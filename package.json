@@ -1,0 +1,19 @@
+{
+  "name": "bear-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Bear Notes — search, read, create, and browse by tag",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "start:http": "bun run src/index.ts --http",
+    "dev": "bun --watch run src/index.ts"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "devDependencies": {
+    "bun-types": "^1.3.11"
+  }
+}
